@@ -15,3 +15,7 @@ Outputs a text file 20150811_1412_lemonjuice.out:
 > ATA6A6TCATAATG55ATAAC5AGATA65CGGATA5G6GG  
 > \>bottom_sequence|5' to 3'  
 > 56GCGTAT66GGGTAT5TGGTTATGG6ATTATGAGTGTAT
+
+---
+
+_Lemon juice can be used to write a hidden message, possibly hidden between lines of a letter. Chemical treatment with iodine reveals the secret message._
