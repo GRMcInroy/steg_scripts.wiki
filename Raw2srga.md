@@ -1,2 +1,2 @@
 # Description
-A simple preprocessing script. The precursor to [_raw2srga_barcodes_](https://github.com/GRMcInroy/steg_scripts/wiki/Raw2srga_barcodes), which additionally employs the _fastx-toolkit_ (Hannon Lab) for inline barcode splitting.
+A simple preprocessing script. The precursor to [_raw2srga_barcodes_](https://github.com/GRMcInroy/steg_scripts/wiki/Raw2srga_barcodes), which additionally employs the _fastx-toolkit_ (Hannon Lab) for in-line barcode splitting.
