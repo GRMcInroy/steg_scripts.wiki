@@ -26,4 +26,4 @@ Outputs a text file 20150811_1644_bakingsoda.out:
 
 ---
 
-_Baking soda can be mixed with water to make an invisible ink. The hidden message can be revealed by exposure to heat. _
+_Baking soda can be mixed with water to make an invisible ink. The hidden message can be revealed by exposure to heat._
