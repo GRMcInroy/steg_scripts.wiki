@@ -1,5 +1,5 @@
 # Description
-_emonjuice_ is a simple script for the encoding of multiple layers of text into DNA. The auxiliary script _steg_functions_ is required.
+_lemonjuice_ is a simple script for the encoding of multiple layers of text into DNA. The auxiliary script _steg_functions_ is required.
 
 # Usage
 Three text files are required as inputs; if fewer than three layers are to be encoded then the same file may be input for multiple layers. The output is a text file (fasta format) containing two DNA sequences of a DNA duplex, a top strand and a bottom strand, both in the 5'to 3' direction. These sequences can be split into lengths suitable for synthesis, have barcodes appended etc.
